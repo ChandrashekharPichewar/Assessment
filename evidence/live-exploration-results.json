@@ -1,0 +1,285 @@
+{
+  "timestampIST": "6/12/2026, 6:31:10 pm",
+  "os": "win32 x64",
+  "browser": "Chromium 159.0.8154.6",
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 400 ()"
+  ],
+  "pageErrors": [],
+  "networkLog": [
+    {
+      "method": "GET",
+      "url": "https://automationintesting.online/ui-api/branding",
+      "status": 200,
+      "reqBody": null,
+      "resBody": "{\"address\":{\"county\":\"Dilbery\",\"line1\":\"Shady Meadows B&B\",\"line2\":\"Shadows valley\",\"postCode\":\"N1 1AA\",\"postTown\":\"Newingtonfordburyshire\"},\"contact\":{\"email\":\"fake@fakeemail.com\",\"name\":\"Shady Meadows B&B\",\"phone\":\"012345678901\"},\"description\":\"Welcome to Shady Meadows, a delightful Bed & Breakfast nestled in the hills on Newingtonfordburyshire. A place so beautiful you will never want to leave. All our rooms have comfortable beds and we provide breakfast from the locally sourced supermarket. It is a delightful place.\",\"directions\":\"Welcome to Shady Meadows, a delightful Bed & Breakfast nestled in the hills on Newingtonfordburyshire. A place so beautiful you will never want to leave. All our rooms have comfortable beds and we provide breakfast from the locally sourced supermarket. It is a delightful place.\",\"logoUrl\":\"/images/rbp-logo.jpg\",\"map\":{\"latitude\":52.6351204,\"longitude\":1.2733774},\"name\":\"Shady Meadows B&B\"}"
+    },
+    {
+      "method": "GET",
+      "url": "https://automationintesting.online/ui-api/room",
+      "status": 200,
+      "reqBody": null,
+      "resBody": "{\"rooms\":[{\"accessible\":true,\"description\":\"Aenean porttitor mauris sit amet lacinia molestie. In posuere accumsan aliquet. Maecenas sit amet nisl massa. Interdum et malesuada fames ac ante.\",\"features\":[\"TV\",\"WiFi\",\"Safe\"],\"image\":\"/images/room1.jpg\",\"roomName\":\"101\",\"roomPrice\":100,\"roomid\":1,\"type\":\"Single\"},{\"accessible\":true,\"description\":\"Vestibulum sollicitudin, lectus ac mollis consequat, lorem orci ultrices tellus, eleifend euismod tortor dui egestas erat. Phasellus et ipsum nisl. \",\"features\":[\"TV\",\"Radio\",\"Safe\"],\"image\":\"/images/room2.jpg\",\"roomName\":\"102\",\"roomPrice\":150,\"roomid\":2,\"type\":\"Double\"},{\"accessible\":true,\"description\":\"Etiam metus metus, fringilla ac sagittis id, consequat vel neque. Nunc commodo quis nisl nec posuere. Etiam at accumsan ex. \",\"features\":[\"Radio\",\"WiFi\",\"Safe\"],\"image\":\"/images/room3.jpg\",\"roomName\":\"103\",\"roomPrice\":225,\"roomid\":3,\"type\":\"Suite\"},{\"accessible\":true,\"description\":\"❗❌Please don't use this room❗❗❗❌\\nSpacious and comfortable room "
+    },
+    {
+      "method": "GET",
+      "url": "https://automationintesting.online/ui-api/room?checkin=2026-12-20&checkout=2026-12-18",
+      "status": 200,
+      "reqBody": null,
+      "resBody": "{\"rooms\":[{\"accessible\":true,\"description\":\"Aenean porttitor mauris sit amet lacinia molestie. In posuere accumsan aliquet. Maecenas sit amet nisl massa. Interdum et malesuada fames ac ante.\",\"features\":[\"TV\",\"WiFi\",\"Safe\"],\"image\":\"/images/room1.jpg\",\"roomName\":\"101\",\"roomPrice\":100,\"roomid\":1,\"type\":\"Single\"},{\"accessible\":true,\"description\":\"Vestibulum sollicitudin, lectus ac mollis consequat, lorem orci ultrices tellus, eleifend euismod tortor dui egestas erat. Phasellus et ipsum nisl. \",\"features\":[\"TV\",\"Radio\",\"Safe\"],\"image\":\"/images/room2.jpg\",\"roomName\":\"102\",\"roomPrice\":150,\"roomid\":2,\"type\":\"Double\"},{\"accessible\":true,\"description\":\"Etiam metus metus, fringilla ac sagittis id, consequat vel neque. Nunc commodo quis nisl nec posuere. Etiam at accumsan ex. \",\"features\":[\"Radio\",\"WiFi\",\"Safe\"],\"image\":\"/images/room3.jpg\",\"roomName\":\"103\",\"roomPrice\":225,\"roomid\":3,\"type\":\"Suite\"},{\"accessible\":true,\"description\":\"❗❌Please don't use this room❗❗❗❌\\nSpacious and comfortable room "
+    },
+    {
+      "method": "GET",
+      "url": "https://automationintesting.online/ui-api/room/1",
+      "status": 200,
+      "reqBody": null,
+      "resBody": "{\"accessible\":true,\"description\":\"Aenean porttitor mauris sit amet lacinia molestie. In posuere accumsan aliquet. Maecenas sit amet nisl massa. Interdum et malesuada fames ac ante.\",\"features\":[\"TV\",\"WiFi\",\"Safe\"],\"image\":\"/images/room1.jpg\",\"roomName\":\"101\",\"roomPrice\":100,\"roomid\":1,\"type\":\"Single\"}"
+    },
+    {
+      "method": "GET",
+      "url": "https://automationintesting.online/ui-api/branding",
+      "status": 200,
+      "reqBody": null,
+      "resBody": "{\"address\":{\"county\":\"Dilbery\",\"line1\":\"Shady Meadows B&B\",\"line2\":\"Shadows valley\",\"postCode\":\"N1 1AA\",\"postTown\":\"Newingtonfordburyshire\"},\"contact\":{\"email\":\"fake@fakeemail.com\",\"name\":\"Shady Meadows B&B\",\"phone\":\"012345678901\"},\"description\":\"Welcome to Shady Meadows, a delightful Bed & Breakfast nestled in the hills on Newingtonfordburyshire. A place so beautiful you will never want to leave. All our rooms have comfortable beds and we provide breakfast from the locally sourced supermarket. It is a delightful place.\",\"directions\":\"Welcome to Shady Meadows, a delightful Bed & Breakfast nestled in the hills on Newingtonfordburyshire. A place so beautiful you will never want to leave. All our rooms have comfortable beds and we provide breakfast from the locally sourced supermarket. It is a delightful place.\",\"logoUrl\":\"/images/rbp-logo.jpg\",\"map\":{\"latitude\":52.6351204,\"longitude\":1.2733774},\"name\":\"Shady Meadows B&B\"}"
+    },
+    {
+      "method": "GET",
+      "url": "https://automationintesting.online/ui-api/room",
+      "status": 200,
+      "reqBody": null,
+      "resBody": "{\"rooms\":[{\"accessible\":true,\"description\":\"Aenean porttitor mauris sit amet lacinia molestie. In posuere accumsan aliquet. Maecenas sit amet nisl massa. Interdum et malesuada fames ac ante.\",\"features\":[\"TV\",\"WiFi\",\"Safe\"],\"image\":\"/images/room1.jpg\",\"roomName\":\"101\",\"roomPrice\":100,\"roomid\":1,\"type\":\"Single\"},{\"accessible\":true,\"description\":\"Vestibulum sollicitudin, lectus ac mollis consequat, lorem orci ultrices tellus, eleifend euismod tortor dui egestas erat. Phasellus et ipsum nisl. \",\"features\":[\"TV\",\"Radio\",\"Safe\"],\"image\":\"/images/room2.jpg\",\"roomName\":\"102\",\"roomPrice\":150,\"roomid\":2,\"type\":\"Double\"},{\"accessible\":true,\"description\":\"Etiam metus metus, fringilla ac sagittis id, consequat vel neque. Nunc commodo quis nisl nec posuere. Etiam at accumsan ex. \",\"features\":[\"Radio\",\"WiFi\",\"Safe\"],\"image\":\"/images/room3.jpg\",\"roomName\":\"103\",\"roomPrice\":225,\"roomid\":3,\"type\":\"Suite\"},{\"accessible\":true,\"description\":\"❗❌Please don't use this room❗❗❗❌\\nSpacious and comfortable room "
+    },
+    {
+      "method": "GET",
+      "url": "https://automationintesting.online/ui-api/report/room/1",
+      "status": 200,
+      "reqBody": null,
+      "resBody": "[{\"end\":\"2026-02-05\",\"start\":\"2026-02-01\",\"title\":\"Unavailable\"},{\"end\":\"2026-12-07\",\"start\":\"2026-12-06\",\"title\":\"Unavailable\"},{\"end\":\"2027-03-19\",\"start\":\"2027-03-18\",\"title\":\"Unavailable\"}]"
+    },
+    {
+      "method": "GET",
+      "url": "https://automationintesting.online/ui-api/branding",
+      "status": 200,
+      "reqBody": null,
+      "resBody": "{\"address\":{\"county\":\"Dilbery\",\"line1\":\"Shady Meadows B&B\",\"line2\":\"Shadows valley\",\"postCode\":\"N1 1AA\",\"postTown\":\"Newingtonfordburyshire\"},\"contact\":{\"email\":\"fake@fakeemail.com\",\"name\":\"Shady Meadows B&B\",\"phone\":\"012345678901\"},\"description\":\"Welcome to Shady Meadows, a delightful Bed & Breakfast nestled in the hills on Newingtonfordburyshire. A place so beautiful you will never want to leave. All our rooms have comfortable beds and we provide breakfast from the locally sourced supermarket. It is a delightful place.\",\"directions\":\"Welcome to Shady Meadows, a delightful Bed & Breakfast nestled in the hills on Newingtonfordburyshire. A place so beautiful you will never want to leave. All our rooms have comfortable beds and we provide breakfast from the locally sourced supermarket. It is a delightful place.\",\"logoUrl\":\"/images/rbp-logo.jpg\",\"map\":{\"latitude\":52.6351204,\"longitude\":1.2733774},\"name\":\"Shady Meadows B&B\"}"
+    },
+    {
+      "method": "GET",
+      "url": "https://automationintesting.online/ui-api/room/1",
+      "status": 200,
+      "reqBody": null,
+      "resBody": "{\"accessible\":true,\"description\":\"Aenean porttitor mauris sit amet lacinia molestie. In posuere accumsan aliquet. Maecenas sit amet nisl massa. Interdum et malesuada fames ac ante.\",\"features\":[\"TV\",\"WiFi\",\"Safe\"],\"image\":\"/images/room1.jpg\",\"roomName\":\"101\",\"roomPrice\":100,\"roomid\":1,\"type\":\"Single\"}"
+    },
+    {
+      "method": "GET",
+      "url": "https://automationintesting.online/ui-api/report/room/1",
+      "status": 200,
+      "reqBody": null,
+      "resBody": "[{\"end\":\"2026-02-05\",\"start\":\"2026-02-01\",\"title\":\"Unavailable\"},{\"end\":\"2026-12-07\",\"start\":\"2026-12-06\",\"title\":\"Unavailable\"},{\"end\":\"2027-03-19\",\"start\":\"2027-03-18\",\"title\":\"Unavailable\"}]"
+    },
+    {
+      "method": "GET",
+      "url": "https://automationintesting.online/ui-api/room",
+      "status": 200,
+      "reqBody": null,
+      "resBody": "{\"rooms\":[{\"accessible\":true,\"description\":\"Aenean porttitor mauris sit amet lacinia molestie. In posuere accumsan aliquet. Maecenas sit amet nisl massa. Interdum et malesuada fames ac ante.\",\"features\":[\"TV\",\"WiFi\",\"Safe\"],\"image\":\"/images/room1.jpg\",\"roomName\":\"101\",\"roomPrice\":100,\"roomid\":1,\"type\":\"Single\"},{\"accessible\":true,\"description\":\"Vestibulum sollicitudin, lectus ac mollis consequat, lorem orci ultrices tellus, eleifend euismod tortor dui egestas erat. Phasellus et ipsum nisl. \",\"features\":[\"TV\",\"Radio\",\"Safe\"],\"image\":\"/images/room2.jpg\",\"roomName\":\"102\",\"roomPrice\":150,\"roomid\":2,\"type\":\"Double\"},{\"accessible\":true,\"description\":\"Etiam metus metus, fringilla ac sagittis id, consequat vel neque. Nunc commodo quis nisl nec posuere. Etiam at accumsan ex. \",\"features\":[\"Radio\",\"WiFi\",\"Safe\"],\"image\":\"/images/room3.jpg\",\"roomName\":\"103\",\"roomPrice\":225,\"roomid\":3,\"type\":\"Suite\"},{\"accessible\":true,\"description\":\"❗❌Please don't use this room❗❗❗❌\\nSpacious and comfortable room "
+    },
+    {
+      "method": "POST",
+      "url": "https://automationintesting.online/ui-api/booking",
+      "status": 400,
+      "reqBody": "{\"roomid\":1,\"firstname\":\"\",\"lastname\":\"\",\"depositpaid\":false,\"bookingdates\":{\"checkin\":\"2026-12-22\",\"checkout\":\"2026-12-24\"},\"email\":\"\",\"phone\":\"\"}",
+      "resBody": "{\"errors\":[\"size must be between 11 and 21\",\"must not be empty\",\"must not be empty\",\"size must be between 3 and 30\",\"Firstname should not be blank\",\"Lastname should not be blank\",\"size must be between 3 and 18\"]}"
+    },
+    {
+      "method": "POST",
+      "url": "https://automationintesting.online/ui-api/booking",
+      "status": 201,
+      "reqBody": "{\"roomid\":1,\"firstname\":\"Kiran\",\"lastname\":\"QAtest\",\"depositpaid\":false,\"bookingdates\":{\"checkin\":\"2026-12-22\",\"checkout\":\"2026-12-24\"},\"email\":\"kiran.qatest@example.com\",\"phone\":\"98765432101\"}",
+      "resBody": "{\"bookingdates\":{\"checkin\":\"2026-12-22\",\"checkout\":\"2026-12-24\"},\"bookingid\":10,\"depositpaid\":false,\"firstname\":\"Kiran\",\"lastname\":\"QAtest\",\"roomid\":1}"
+    },
+    {
+      "method": "GET",
+      "url": "https://automationintesting.online/ui-api/branding",
+      "status": 200,
+      "reqBody": null,
+      "resBody": "{\"address\":{\"county\":\"Dilbery\",\"line1\":\"Shady Meadows B&B\",\"line2\":\"Shadows valley\",\"postCode\":\"N1 1AA\",\"postTown\":\"Newingtonfordburyshire\"},\"contact\":{\"email\":\"fake@fakeemail.com\",\"name\":\"Shady Meadows B&B\",\"phone\":\"012345678901\"},\"description\":\"Welcome to Shady Meadows, a delightful Bed & Breakfast nestled in the hills on Newingtonfordburyshire. A place so beautiful you will never want to leave. All our rooms have comfortable beds and we provide breakfast from the locally sourced supermarket. It is a delightful place.\",\"directions\":\"Welcome to Shady Meadows, a delightful Bed & Breakfast nestled in the hills on Newingtonfordburyshire. A place so beautiful you will never want to leave. All our rooms have comfortable beds and we provide breakfast from the locally sourced supermarket. It is a delightful place.\",\"logoUrl\":\"/images/rbp-logo.jpg\",\"map\":{\"latitude\":52.6351204,\"longitude\":1.2733774},\"name\":\"Shady Meadows B&B\"}"
+    },
+    {
+      "method": "GET",
+      "url": "https://automationintesting.online/ui-api/room",
+      "status": 200,
+      "reqBody": null,
+      "resBody": "{\"rooms\":[{\"accessible\":true,\"description\":\"Aenean porttitor mauris sit amet lacinia molestie. In posuere accumsan aliquet. Maecenas sit amet nisl massa. Interdum et malesuada fames ac ante.\",\"features\":[\"TV\",\"WiFi\",\"Safe\"],\"image\":\"/images/room1.jpg\",\"roomName\":\"101\",\"roomPrice\":100,\"roomid\":1,\"type\":\"Single\"},{\"accessible\":true,\"description\":\"Vestibulum sollicitudin, lectus ac mollis consequat, lorem orci ultrices tellus, eleifend euismod tortor dui egestas erat. Phasellus et ipsum nisl. \",\"features\":[\"TV\",\"Radio\",\"Safe\"],\"image\":\"/images/room2.jpg\",\"roomName\":\"102\",\"roomPrice\":150,\"roomid\":2,\"type\":\"Double\"},{\"accessible\":true,\"description\":\"Etiam metus metus, fringilla ac sagittis id, consequat vel neque. Nunc commodo quis nisl nec posuere. Etiam at accumsan ex. \",\"features\":[\"Radio\",\"WiFi\",\"Safe\"],\"image\":\"/images/room3.jpg\",\"roomName\":\"103\",\"roomPrice\":225,\"roomid\":3,\"type\":\"Suite\"},{\"accessible\":true,\"description\":\"❗❌Please don't use this room❗❗❗❌\\nSpacious and comfortable room "
+    },
+    {
+      "method": "POST",
+      "url": "https://automationintesting.online/ui-api/message",
+      "status": 200,
+      "reqBody": "{\"name\":\"Asha Tester\",\"email\":\"asha.tester@example.com\",\"phone\":\"98765432101\",\"subject\":\"Room Inquiry QA\",\"description\":\"Checking accessibility and late check-in options.\"}",
+      "resBody": "{\"success\":true}"
+    },
+    {
+      "method": "POST",
+      "url": "https://automationintesting.online/ui-api/auth/login",
+      "status": 200,
+      "reqBody": "{\"username\":\"admin\",\"password\":\"password\"}",
+      "resBody": null
+    },
+    {
+      "method": "POST",
+      "url": "https://automationintesting.online/ui-api/auth/validate",
+      "status": 200,
+      "reqBody": "{\"token\":\"psuJVguxmnLgX0b3\"}",
+      "resBody": "{\"valid\":true}"
+    },
+    {
+      "method": "GET",
+      "url": "https://automationintesting.online/ui-api/message/count",
+      "status": 200,
+      "reqBody": null,
+      "resBody": "{\"count\":5}"
+    },
+    {
+      "method": "GET",
+      "url": "https://automationintesting.online/ui-api/room",
+      "status": 200,
+      "reqBody": null,
+      "resBody": "{\"rooms\":[{\"accessible\":true,\"description\":\"Aenean porttitor mauris sit amet lacinia molestie. In posuere accumsan aliquet. Maecenas sit amet nisl massa. Interdum et malesuada fames ac ante.\",\"features\":[\"TV\",\"WiFi\",\"Safe\"],\"image\":\"/images/room1.jpg\",\"roomName\":\"101\",\"roomPrice\":100,\"roomid\":1,\"type\":\"Single\"},{\"accessible\":true,\"description\":\"Vestibulum sollicitudin, lectus ac mollis consequat, lorem orci ultrices tellus, eleifend euismod tortor dui egestas erat. Phasellus et ipsum nisl. \",\"features\":[\"TV\",\"Radio\",\"Safe\"],\"image\":\"/images/room2.jpg\",\"roomName\":\"102\",\"roomPrice\":150,\"roomid\":2,\"type\":\"Double\"},{\"accessible\":true,\"description\":\"Etiam metus metus, fringilla ac sagittis id, consequat vel neque. Nunc commodo quis nisl nec posuere. Etiam at accumsan ex. \",\"features\":[\"Radio\",\"WiFi\",\"Safe\"],\"image\":\"/images/room3.jpg\",\"roomName\":\"103\",\"roomPrice\":225,\"roomid\":3,\"type\":\"Suite\"},{\"accessible\":true,\"description\":\"❗❌Please don't use this room❗❗❗❌\\nSpacious and comfortable room "
+    },
+    {
+      "method": "POST",
+      "url": "https://automationintesting.online/ui-api/room",
+      "status": 200,
+      "reqBody": "{\"roomName\":\"404\",\"type\":\"Suite\",\"accessible\":true,\"description\":\"Please enter a description for this room\",\"image\":\"https://www.mwtestconsultancy.co.uk/img/room1.jpg\",\"roomPrice\":\"250\",\"features\":[\"WiFi\"]}",
+      "resBody": "{\"success\":true}"
+    },
+    {
+      "method": "GET",
+      "url": "https://automationintesting.online/ui-api/room",
+      "status": 200,
+      "reqBody": null,
+      "resBody": "{\"rooms\":[{\"accessible\":true,\"description\":\"Aenean porttitor mauris sit amet lacinia molestie. In posuere accumsan aliquet. Maecenas sit amet nisl massa. Interdum et malesuada fames ac ante.\",\"features\":[\"TV\",\"WiFi\",\"Safe\"],\"image\":\"/images/room1.jpg\",\"roomName\":\"101\",\"roomPrice\":100,\"roomid\":1,\"type\":\"Single\"},{\"accessible\":true,\"description\":\"Vestibulum sollicitudin, lectus ac mollis consequat, lorem orci ultrices tellus, eleifend euismod tortor dui egestas erat. Phasellus et ipsum nisl. \",\"features\":[\"TV\",\"Radio\",\"Safe\"],\"image\":\"/images/room2.jpg\",\"roomName\":\"102\",\"roomPrice\":150,\"roomid\":2,\"type\":\"Double\"},{\"accessible\":true,\"description\":\"Etiam metus metus, fringilla ac sagittis id, consequat vel neque. Nunc commodo quis nisl nec posuere. Etiam at accumsan ex. \",\"features\":[\"Radio\",\"WiFi\",\"Safe\"],\"image\":\"/images/room3.jpg\",\"roomName\":\"103\",\"roomPrice\":225,\"roomid\":3,\"type\":\"Suite\"},{\"accessible\":true,\"description\":\"❗❌Please don't use this room❗❗❗❌\\nSpacious and comfortable room "
+    },
+    {
+      "method": "POST",
+      "url": "https://automationintesting.online/ui-api/auth/validate",
+      "status": 200,
+      "reqBody": "{\"token\":\"psuJVguxmnLgX0b3\"}",
+      "resBody": "{\"valid\":true}"
+    },
+    {
+      "method": "GET",
+      "url": "https://automationintesting.online/ui-api/message/count",
+      "status": 200,
+      "reqBody": null,
+      "resBody": "{\"count\":5}"
+    },
+    {
+      "method": "GET",
+      "url": "https://automationintesting.online/ui-api/message",
+      "status": 200,
+      "reqBody": null,
+      "resBody": "{\"messages\":[{\"id\":1,\"name\":\"James Dean\",\"read\":false,\"subject\":\"Booking enquiry\"},{\"id\":2,\"name\":\"QADates Run1796561955557\",\"read\":false,\"subject\":\"You have a new booking!\"},{\"id\":3,\"name\":\"QAHappy Run1796561955560\",\"read\":false,\"subject\":\"You have a new booking!\"},{\"id\":4,\"name\":\"Kiran QAtest\",\"read\":false,\"subject\":\"You have a new booking!\"},{\"id\":5,\"name\":\"Asha Tester\",\"read\":false,\"subject\":\"Room Inquiry QA\"}]}"
+    },
+    {
+      "method": "GET",
+      "url": "https://automationintesting.online/ui-api/branding",
+      "status": 200,
+      "reqBody": null,
+      "resBody": "{\"address\":{\"county\":\"Dilbery\",\"line1\":\"Shady Meadows B&B\",\"line2\":\"Shadows valley\",\"postCode\":\"N1 1AA\",\"postTown\":\"Newingtonfordburyshire\"},\"contact\":{\"email\":\"fake@fakeemail.com\",\"name\":\"Shady Meadows B&B\",\"phone\":\"012345678901\"},\"description\":\"Welcome to Shady Meadows, a delightful Bed & Breakfast nestled in the hills on Newingtonfordburyshire. A place so beautiful you will never want to leave. All our rooms have comfortable beds and we provide breakfast from the locally sourced supermarket. It is a delightful place.\",\"directions\":\"Welcome to Shady Meadows, a delightful Bed & Breakfast nestled in the hills on Newingtonfordburyshire. A place so beautiful you will never want to leave. All our rooms have comfortable beds and we provide breakfast from the locally sourced supermarket. It is a delightful place.\",\"logoUrl\":\"/images/rbp-logo.jpg\",\"map\":{\"latitude\":52.6351204,\"longitude\":1.2733774},\"name\":\"Shady Meadows B&B\"}"
+    },
+    {
+      "method": "GET",
+      "url": "https://automationintesting.online/ui-api/room",
+      "status": 200,
+      "reqBody": null,
+      "resBody": "{\"rooms\":[{\"accessible\":true,\"description\":\"Aenean porttitor mauris sit amet lacinia molestie. In posuere accumsan aliquet. Maecenas sit amet nisl massa. Interdum et malesuada fames ac ante.\",\"features\":[\"TV\",\"WiFi\",\"Safe\"],\"image\":\"/images/room1.jpg\",\"roomName\":\"101\",\"roomPrice\":100,\"roomid\":1,\"type\":\"Single\"},{\"accessible\":true,\"description\":\"Vestibulum sollicitudin, lectus ac mollis consequat, lorem orci ultrices tellus, eleifend euismod tortor dui egestas erat. Phasellus et ipsum nisl. \",\"features\":[\"TV\",\"Radio\",\"Safe\"],\"image\":\"/images/room2.jpg\",\"roomName\":\"102\",\"roomPrice\":150,\"roomid\":2,\"type\":\"Double\"},{\"accessible\":true,\"description\":\"Etiam metus metus, fringilla ac sagittis id, consequat vel neque. Nunc commodo quis nisl nec posuere. Etiam at accumsan ex. \",\"features\":[\"Radio\",\"WiFi\",\"Safe\"],\"image\":\"/images/room3.jpg\",\"roomName\":\"103\",\"roomPrice\":225,\"roomid\":3,\"type\":\"Suite\"},{\"accessible\":true,\"description\":\"❗❌Please don't use this room❗❗❗❌\\nSpacious and comfortable room "
+    },
+    {
+      "method": "POST",
+      "url": "https://automationintesting.online/ui-api/auth/validate",
+      "status": 200,
+      "reqBody": "{\"token\":\"psuJVguxmnLgX0b3\"}",
+      "resBody": "{\"valid\":true}"
+    },
+    {
+      "method": "GET",
+      "url": "https://automationintesting.online/ui-api/message/count",
+      "status": 200,
+      "reqBody": null,
+      "resBody": "{\"count\":5}"
+    },
+    {
+      "method": "GET",
+      "url": "https://automationintesting.online/ui-api/room",
+      "status": 200,
+      "reqBody": null,
+      "resBody": "{\"rooms\":[{\"accessible\":true,\"description\":\"Aenean porttitor mauris sit amet lacinia molestie. In posuere accumsan aliquet. Maecenas sit amet nisl massa. Interdum et malesuada fames ac ante.\",\"features\":[\"TV\",\"WiFi\",\"Safe\"],\"image\":\"/images/room1.jpg\",\"roomName\":\"101\",\"roomPrice\":100,\"roomid\":1,\"type\":\"Single\"},{\"accessible\":true,\"description\":\"Vestibulum sollicitudin, lectus ac mollis consequat, lorem orci ultrices tellus, eleifend euismod tortor dui egestas erat. Phasellus et ipsum nisl. \",\"features\":[\"TV\",\"Radio\",\"Safe\"],\"image\":\"/images/room2.jpg\",\"roomName\":\"102\",\"roomPrice\":150,\"roomid\":2,\"type\":\"Double\"},{\"accessible\":true,\"description\":\"Etiam metus metus, fringilla ac sagittis id, consequat vel neque. Nunc commodo quis nisl nec posuere. Etiam at accumsan ex. \",\"features\":[\"Radio\",\"WiFi\",\"Safe\"],\"image\":\"/images/room3.jpg\",\"roomName\":\"103\",\"roomPrice\":225,\"roomid\":3,\"type\":\"Suite\"},{\"accessible\":true,\"description\":\"❗❌Please don't use this room❗❗❗❌\\nSpacious and comfortable room "
+    },
+    {
+      "method": "DELETE",
+      "url": "https://automationintesting.online/ui-api/room/5",
+      "status": 200,
+      "reqBody": null,
+      "resBody": "{\"success\":true}"
+    },
+    {
+      "method": "GET",
+      "url": "https://automationintesting.online/ui-api/room",
+      "status": 200,
+      "reqBody": null,
+      "resBody": "{\"rooms\":[{\"accessible\":true,\"description\":\"Aenean porttitor mauris sit amet lacinia molestie. In posuere accumsan aliquet. Maecenas sit amet nisl massa. Interdum et malesuada fames ac ante.\",\"features\":[\"TV\",\"WiFi\",\"Safe\"],\"image\":\"/images/room1.jpg\",\"roomName\":\"101\",\"roomPrice\":100,\"roomid\":1,\"type\":\"Single\"},{\"accessible\":true,\"description\":\"Vestibulum sollicitudin, lectus ac mollis consequat, lorem orci ultrices tellus, eleifend euismod tortor dui egestas erat. Phasellus et ipsum nisl. \",\"features\":[\"TV\",\"Radio\",\"Safe\"],\"image\":\"/images/room2.jpg\",\"roomName\":\"102\",\"roomPrice\":150,\"roomid\":2,\"type\":\"Double\"},{\"accessible\":true,\"description\":\"Etiam metus metus, fringilla ac sagittis id, consequat vel neque. Nunc commodo quis nisl nec posuere. Etiam at accumsan ex. \",\"features\":[\"Radio\",\"WiFi\",\"Safe\"],\"image\":\"/images/room3.jpg\",\"roomName\":\"103\",\"roomPrice\":225,\"roomid\":3,\"type\":\"Suite\"},{\"accessible\":true,\"description\":\"❗❌Please don't use this room❗❗❗❌\\nSpacious and comfortable room "
+    }
+  ],
+  "findings": {
+    "a11yAudit": {
+      "brokenLabels": [
+        {
+          "text": "Check In",
+          "forAttr": "checkin",
+          "hasTarget": false
+        },
+        {
+          "text": "Check Out",
+          "forAttr": "checkout",
+          "hasTarget": false
+        },
+        {
+          "text": "Message",
+          "forAttr": "message",
+          "hasTarget": false
+        }
+      ],
+      "missingAlt": [
+        "https://c.tile.openstreetmap.org/17/65998/42915.png",
+        "https://c.tile.openstreetmap.org/17/65998/42916.png",
+        "https://c.tile.openstreetmap.org/17/65998/42917.png",
+        "https://c.tile.openstreetmap.org/17/65999/42915.png",
+        "https://c.tile.openstreetmap.org/17/65999/42916.png",
+        "https://c.tile.openstreetmap.org/17/65999/42917.png",
+        "https://c.tile.openstreetmap.org/17/66000/42915.png",
+        "https://c.tile.openstreetmap.org/17/66000/42916.png",
+        "https://c.tile.openstreetmap.org/17/66000/42917.png"
+      ],
+      "roomCardsCount": 3
+    },
+    "dateInputCount": 2,
+    "roomsAfterReverseDates": 3,
+    "reservationNoParams": {
+      "spinnerVisible": true,
+      "bookNowVisible": false
+    },
+    "bookingEmptyErrors": [
+      "size must be between 11 and 21must not be emptymust not be emptysize must be between 3 and 30Firstname should not be blankLastname should not be blanksize must be between 3 and 18"
+    ],
+    "bookingConfirmedText": "Booking Confirmed\n\nYour booking has been confirmed for the following dates:\n\n2026-12-22 - 2026-12-24\n\nReturn home",
+    "contactResult": "Thanks for getting in touch Asha Tester!\n\nWe'll get back to you about\n\nRoom Inquiry QA\n\nas soon as possible.",
+    "adminRoomsBefore": 4,
+    "adminRoomsAfter": 5,
+    "adminMessagesCount": 6,
+    "publicRoomsAfterCreate": 3,
+    "publicRoom404Visible": false,
+    "cleanedUpRoom404": true
+  }
+}

@@ -1,0 +1,435 @@
+=== QUERY 1 ===
+-- ============================================================================
+-- Part 5: SQL Data Verification (PostgreSQL)
+-- Reference "now": 2026-03-01 00:00
+-- Note: Schema & seed data from the assessment are assumed loaded.
+-- ============================================================================
+-- ============================================================================
+-- SECTION 1: REQUIRED QUERIES
+-- ============================================================================
+-- 1.1 Lists every room with its confirmed booking count and total booked value (0 if none), normalizing status case.
+Rows: 7
+[
+  {
+    "room_id": 1,
+    "room_number": "101",
+    "room_type": "Single",
+    "confirmed_bookings": 2,
+    "total_booked_value": 17500
+  },
+  {
+    "room_id": 2,
+    "room_number": "102",
+    "room_type": "Double",
+    "confirmed_bookings": 3,
+    "total_booked_value": 28000
+  },
+  {
+    "room_id": 3,
+    "room_number": "103",
+    "room_type": "Twin",
+    "confirmed_bookings": 1,
+    "total_booked_value": 3800
+  },
+  {
+    "room_id": 4,
+    "room_number": "201",
+    "room_type": "Family",
+    "confirmed_bookings": 2,
+    "total_booked_value": 40500
+  },
+  {
+    "room_id": 5,
+    "room_number": "202",
+    "room_type": "Suite",
+    "confirmed_bookings": 0,
+    "total_booked_value": 0
+  },
+  {
+    "room_id": 6,
+    "room_number": "101",
+    "room_type": "Double",
+    "confirmed_bookings": 1,
+    "total_booked_value": 4000
+  },
+  {
+    "room_id": 7,
+    "room_number": "203",
+    "room_type": "Single",
+    "confirmed_bookings": 0,
+    "total_booked_value": 0
+  }
+]
+
+=== QUERY 2 ===
+-- 1.2 Finds guests who have more than one booking using GROUP BY and HAVING.
+Rows: 3
+[
+  {
+    "guest_id": 1,
+    "firstname": "Rahul",
+    "lastname": "Verma",
+    "email": "rahul.verma@example.com",
+    "booking_count": 2
+  },
+  {
+    "guest_id": 2,
+    "firstname": "Meera",
+    "lastname": "Nair",
+    "email": "meera.nair@example.com",
+    "booking_count": 2
+  },
+  {
+    "guest_id": 6,
+    "firstname": "Daniel",
+    "lastname": "Joseph",
+    "email": "daniel.joseph@example.com",
+    "booking_count": 2
+  }
+]
+
+=== QUERY 3 ===
+-- 1.3 Finds rooms free for every night from 2026-03-12 to the morning of 2026-03-14 (checkout day frees the room).
+Rows: 5
+[
+  {
+    "room_id": 2,
+    "room_number": "102",
+    "room_type": "Double"
+  },
+  {
+    "room_id": 3,
+    "room_number": "103",
+    "room_type": "Twin"
+  },
+  {
+    "room_id": 4,
+    "room_number": "201",
+    "room_type": "Family"
+  },
+  {
+    "room_id": 5,
+    "room_number": "202",
+    "room_type": "Suite"
+  },
+  {
+    "room_id": 7,
+    "room_number": "203",
+    "room_type": "Single"
+  }
+]
+
+=== QUERY 4 ===
+-- 1.4 Calculates total nights booked per room in March 2026 (clamping stays to March and excluding cancelled bookings).
+Rows: 7
+[
+  {
+    "room_id": 1,
+    "room_number": "101",
+    "room_type": "Single",
+    "march_2026_nights_booked": 7
+  },
+  {
+    "room_id": 2,
+    "room_number": "102",
+    "room_type": "Double",
+    "march_2026_nights_booked": 3
+  },
+  {
+    "room_id": 3,
+    "room_number": "103",
+    "room_type": "Twin",
+    "march_2026_nights_booked": 0
+  },
+  {
+    "room_id": 4,
+    "room_number": "201",
+    "room_type": "Family",
+    "march_2026_nights_booked": 3
+  },
+  {
+    "room_id": 5,
+    "room_number": "202",
+    "room_type": "Suite",
+    "march_2026_nights_booked": 0
+  },
+  {
+    "room_id": 6,
+    "room_number": "101",
+    "room_type": "Double",
+    "march_2026_nights_booked": 1
+  },
+  {
+    "room_id": 7,
+    "room_number": "203",
+    "room_type": "Single",
+    "march_2026_nights_booked": 0
+  }
+]
+
+=== QUERY 5 ===
+-- ============================================================================
+-- SECTION 2: DATA AUDIT QUERIES
+-- ============================================================================
+-- 2.1 Rooms with NULL or non-positive price_per_night (rooms 5 and 7).
+Rows: 2
+[
+  {
+    "id": 5,
+    "room_number": "202",
+    "room_type": "Suite",
+    "price_per_night": null
+  },
+  {
+    "id": 7,
+    "room_number": "203",
+    "room_type": "Single",
+    "price_per_night": 0
+  }
+]
+
+=== QUERY 6 ===
+-- 2.2 Duplicate room_number across different room records (room_number '101' on ids 1 and 6).
+Rows: 1
+[
+  {
+    "room_number": "101",
+    "occurrences": 2,
+    "room_ids": [
+      1,
+      6
+    ]
+  }
+]
+
+=== QUERY 7 ===
+-- 2.3 Guests with missing phone numbers, invalid email format, or duplicate case-insensitive email.
+Rows: 4
+[
+  {
+    "id": 1,
+    "firstname": "Rahul",
+    "lastname": "Verma",
+    "email": "rahul.verma@example.com",
+    "phone": "9800000001"
+  },
+  {
+    "id": 3,
+    "firstname": "Arjun",
+    "lastname": "Mehta",
+    "email": "arjun.mehta@example.com",
+    "phone": null
+  },
+  {
+    "id": 4,
+    "firstname": "Rahul",
+    "lastname": "Verma",
+    "email": "Rahul.Verma@example.com",
+    "phone": "9800000001"
+  },
+  {
+    "id": 5,
+    "firstname": "Fatima",
+    "lastname": "Khan",
+    "email": "fatima.khanexample.com",
+    "phone": "9800000005"
+  }
+]
+
+=== QUERY 8 ===
+-- 2.4 Bookings with invalid date ranges (checkout <= checkin) or created_at after checkin.
+Rows: 3
+[
+  {
+    "id": 3,
+    "room_id": 2,
+    "guest_id": 3,
+    "checkin": "2026-03-05T00:00:00.000Z",
+    "checkout": "2026-03-03T00:00:00.000Z",
+    "created_at": "2026-02-04T03:45:00.000Z",
+    "totalprice": 8000
+  },
+  {
+    "id": 4,
+    "room_id": 3,
+    "guest_id": 4,
+    "checkin": "2026-03-20T00:00:00.000Z",
+    "checkout": "2026-03-20T00:00:00.000Z",
+    "created_at": "2026-02-06T10:30:00.000Z",
+    "totalprice": 3800
+  },
+  {
+    "id": 5,
+    "room_id": 4,
+    "guest_id": 6,
+    "checkin": "2026-02-10T00:00:00.000Z",
+    "checkout": "2026-02-13T00:00:00.000Z",
+    "created_at": "2026-02-20T06:30:00.000Z",
+    "totalprice": 19500
+  }
+]
+
+=== QUERY 9 ===
+-- 2.5 Overlapping active bookings on the same room (double-booking on room_id 1: bookings 1 and 2).
+Rows: 1
+[
+  {
+    "booking_1_id": 1,
+    "booking_2_id": 2,
+    "room_id": 1,
+    "b1_checkin": "2026-03-10T00:00:00.000Z",
+    "b1_checkout": "2026-03-14T00:00:00.000Z",
+    "b2_checkin": "2026-03-12T00:00:00.000Z",
+    "b2_checkout": "2026-03-15T00:00:00.000Z"
+  }
+]
+
+=== QUERY 10 ===
+-- 2.6 Bookings referencing non-existent rooms or non-existent guests (orphan foreign keys).
+Rows: 2
+[
+  {
+    "booking_id": 6,
+    "room_id": 9,
+    "guest_id": 7,
+    "room_issue": "Missing room",
+    "guest_issue": null
+  },
+  {
+    "booking_id": 7,
+    "room_id": 2,
+    "guest_id": 42,
+    "room_issue": null,
+    "guest_issue": "Missing guest"
+  }
+]
+
+=== QUERY 11 ===
+-- 2.7 Bookings with non-canonical status casing or totalprice mismatch vs (nights * price_per_night).
+Rows: 3
+[
+  {
+    "booking_id": 3,
+    "status": "confirmed",
+    "checkin": "2026-03-05T00:00:00.000Z",
+    "checkout": "2026-03-03T00:00:00.000Z",
+    "nights": -2,
+    "price_per_night": 4000,
+    "expected_total": -8000,
+    "actual_total": 8000
+  },
+  {
+    "booking_id": 4,
+    "status": "confirmed",
+    "checkin": "2026-03-20T00:00:00.000Z",
+    "checkout": "2026-03-20T00:00:00.000Z",
+    "nights": 0,
+    "price_per_night": 3800,
+    "expected_total": 0,
+    "actual_total": 3800
+  },
+  {
+    "booking_id": 8,
+    "status": "Confirmed",
+    "checkin": "2026-03-25T00:00:00.000Z",
+    "checkout": "2026-03-28T00:00:00.000Z",
+    "nights": 3,
+    "price_per_night": 6500,
+    "expected_total": 19500,
+    "actual_total": 21000
+  }
+]
+
+=== QUERY 12 ===
+-- 2.8 Payment anomalies: orphan booking_id, duplicate captured charges, overpayment, payment on cancelled booking, depositpaid=TRUE with failed payment, and payment before booking created_at.
+Rows: 7
+[
+  {
+    "payment_id": 2,
+    "booking_id": 2,
+    "amount": 7500,
+    "payment_status": "captured",
+    "paid_at": "2026-02-03T06:01:00.000Z",
+    "booking_total": 7500,
+    "depositpaid": true,
+    "booking_status": "confirmed",
+    "booking_created_at": "2026-02-03T06:00:00.000Z"
+  },
+  {
+    "payment_id": 3,
+    "booking_id": 2,
+    "amount": 7500,
+    "payment_status": "captured",
+    "paid_at": "2026-02-03T06:01:00.000Z",
+    "booking_total": 7500,
+    "depositpaid": true,
+    "booking_status": "confirmed",
+    "booking_created_at": "2026-02-03T06:00:00.000Z"
+  },
+  {
+    "payment_id": 5,
+    "booking_id": 8,
+    "amount": 25000,
+    "payment_status": "captured",
+    "paid_at": "2026-02-18T13:36:00.000Z",
+    "booking_total": 21000,
+    "depositpaid": true,
+    "booking_status": "Confirmed",
+    "booking_created_at": "2026-02-18T13:35:00.000Z"
+  },
+  {
+    "payment_id": 6,
+    "booking_id": 9,
+    "amount": 7600,
+    "payment_status": "captured",
+    "paid_at": "2026-02-22T02:11:00.000Z",
+    "booking_total": 7600,
+    "depositpaid": true,
+    "booking_status": "cancelled",
+    "booking_created_at": "2026-02-22T02:10:00.000Z"
+  },
+  {
+    "payment_id": 7,
+    "booking_id": 15,
+    "amount": 4000,
+    "payment_status": "captured",
+    "paid_at": "2026-02-24T07:30:00.000Z",
+    "booking_total": null,
+    "depositpaid": null,
+    "booking_status": null,
+    "booking_created_at": null
+  },
+  {
+    "payment_id": 8,
+    "booking_id": 11,
+    "amount": 4000,
+    "payment_status": "failed",
+    "paid_at": "2026-02-27T04:31:00.000Z",
+    "booking_total": 4000,
+    "depositpaid": true,
+    "booking_status": "confirmed",
+    "booking_created_at": "2026-02-27T04:30:00.000Z"
+  },
+  {
+    "payment_id": 9,
+    "booking_id": 6,
+    "amount": 2500,
+    "payment_status": "captured",
+    "paid_at": "2026-02-15T03:10:00.000Z",
+    "booking_total": 2500,
+    "depositpaid": true,
+    "booking_status": "confirmed",
+    "booking_created_at": "2026-02-15T03:15:00.000Z"
+  }
+]
+
+=== QUERY 13 ===
+-- 2.9 Messages referencing non-existent guests (orphan guest_id 99 on message 3).
+Rows: 1
+[
+  {
+    "message_id": 3,
+    "guest_id": 99,
+    "subject": "Refund request"
+  }
+]
