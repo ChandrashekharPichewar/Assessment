@@ -7,7 +7,7 @@ Comprehensive quality assurance assessment covering **Shady Meadows B&B** (`http
 - **Scope:** Product understanding, 3 exploratory testing sessions, 35 manual test cases, Postman/Newman API collection (20 requests + 8-step chained E2E flow), PostgreSQL data verification & audit (13 queries), 10 verified bug reports, test strategy, and Playwright (JavaScript) bonus automation.
 - **Environment:** Windows 11 (`win32 x64`), Chromium `159.0.8154.6` (`1280x800`), Node.js `v20.15.1`, Playwright `@playwright/test`, Newman CLI, PostgreSQL (`PGlite`).
 - **Tested On:** `6 Dec 2026, 18:24–20:00 IST` (live public environments; `restful-booker-platform` source inspected only as reference).
-- **Walkthrough Video (<= 3 min):** `[ADD_YOUR_GOOGLE_DRIVE_OR_LOOM_LINK_HERE]` *(ensure view access is enabled before submitting)*
+- **Walkthrough Video (<= 3 min):** https://drive.google.com/file/d/1nAhxC0ehletK4nJhYXhbCSiQ0UXQ6h93/view?usp=sharing
 - **Resume:** https://drive.google.com/file/d/19PzhZaOsDTpTI0Ru0WySMMlly5EDtvDp/view?usp=sharing
 
 ## Repository Index
