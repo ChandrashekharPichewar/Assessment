@@ -8,6 +8,7 @@ Comprehensive quality assurance assessment covering **Shady Meadows B&B** (`http
 - **Environment:** Windows 11 (`win32 x64`), Chromium `159.0.8154.6` (`1280x800`), Node.js `v20.15.1`, Playwright `@playwright/test`, Newman CLI, PostgreSQL (`PGlite`).
 - **Tested On:** `6 Dec 2026, 18:24–20:00 IST` (live public environments; `restful-booker-platform` source inspected only as reference).
 - **Walkthrough Video (<= 3 min):** `[ADD_YOUR_GOOGLE_DRIVE_OR_LOOM_LINK_HERE]` *(ensure view access is enabled before submitting)*
+- **Resume:** https://drive.google.com/file/d/19PzhZaOsDTpTI0Ru0WySMMlly5EDtvDp/view?usp=sharing
 
 ## Repository Index
 
